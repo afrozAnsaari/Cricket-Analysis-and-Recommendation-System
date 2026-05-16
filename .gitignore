@@ -1,0 +1,8 @@
+RawData/
+data_processed/
+outputs/
+
+# Large CSVs
+*.csv
+analytics.db 
+*.db 
